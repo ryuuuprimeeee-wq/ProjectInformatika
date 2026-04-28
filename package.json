@@ -1,0 +1,23 @@
+{
+  "name": "forto_folio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ryuuuprimeeee-wq/CodingCamp-3Nov25-Syahrul-Ramadhan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ryuuuprimeeee-wq/CodingCamp-3Nov25-Syahrul-Ramadhan/issues"
+  },
+  "homepage": "https://github.com/ryuuuprimeeee-wq/CodingCamp-3Nov25-Syahrul-Ramadhan#readme",
+  "devDependencies": {
+    "tailwindcss": "^4.1.17"
+  }
+}
